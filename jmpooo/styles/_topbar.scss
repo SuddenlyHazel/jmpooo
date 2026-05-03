@@ -1,0 +1,110 @@
+.app-shell__topbar {
+  background-color: var(--app-topbar-bg);
+  border-bottom: 1px solid var(--app-border);
+  color: var(--app-text);
+  display: grid;
+  gap: 0.35rem;
+  padding: 0.75rem 1rem 0.55rem;
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+
+.topbar__row {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  min-width: 0;
+}
+
+.brand {
+  color: var(--app-text);
+  font-size: 1.125rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.brand:hover {
+  color: var(--app-text-strong);
+}
+
+.brand:focus-visible {
+  outline: 2px solid var(--app-focus-ring);
+  outline-offset: 2px;
+}
+
+.topbar__endpoint {
+  color: var(--app-text-muted);
+  font-size: 0.72rem;
+  line-height: 1.2;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.nav__list,
+.action-bar__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.topbar__actions .nav__list {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.topbar__actions a,
+.topbar__actions button,
+.action-bar__menu button {
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.topbar__actions {
+  display: flex;
+  align-items: center;
+}
+
+.topbar__actions a,
+.topbar__actions button,
+.action-bar__menu button {
+  align-items: center;
+  background: var(--app-surface);
+  border: 1px solid var(--app-border-strong);
+  border-radius: 0;
+  color: var(--app-text);
+  cursor: pointer;
+  display: inline-flex;
+  gap: 0.2rem;
+  justify-content: center;
+  padding: 0.45rem 0.8rem;
+  text-decoration: none;
+}
+
+.topbar__actions a:hover,
+.topbar__actions button:hover,
+.action-bar__menu button:hover {
+  background: var(--app-surface);
+  border-color: var(--app-accent);
+}
+
+.topbar__actions .topbar__login--authed {
+  border-color: var(--app-accent);
+  color: var(--app-text-strong);
+}
+
+.topbar__actions a:hover,
+.topbar__actions button:hover,
+.action-bar__menu button:hover,
+.topbar__actions a:focus-visible,
+.topbar__actions button:focus-visible,
+.action-bar__menu button:focus-visible {
+  background: var(--app-surface-hover);
+  box-shadow: 0 0 16px var(--app-glow);
+  outline: 1px solid var(--app-focus-ring);
+  outline-offset: 2px;
+}

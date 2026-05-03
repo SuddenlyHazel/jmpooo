@@ -1,0 +1,46 @@
+.app-shell {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.app-shell__body {
+  display: grid;
+  grid-template-columns: 16rem 1fr;
+  min-height: 0;
+  border-top: 1px solid var(--app-border);
+  min-width: 0;
+}
+
+@media (max-width: 840px) {
+  .app-shell__body {
+    grid-template-columns: 13rem 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .app-shell__topbar {
+    gap: 0.6rem;
+  }
+
+  .topbar__row {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+
+  .app-shell__body {
+    grid-template-columns: 1fr;
+  }
+
+  .app-shell__action-bar {
+    border-right: none;
+    border-bottom: 1px solid var(--app-border);
+  }
+
+  .topbar__actions .nav__list {
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+  }
+}

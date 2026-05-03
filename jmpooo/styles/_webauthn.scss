@@ -1,0 +1,121 @@
+.auth-modal {
+  align-items: center;
+  display: grid;
+  inset: 0;
+  justify-items: center;
+  padding: 1rem;
+  position: fixed;
+  z-index: 20;
+}
+
+.auth-modal__backdrop {
+  background: rgba(8, 4, 0, 0.78);
+  inset: 0;
+  position: absolute;
+}
+
+.auth-modal__panel {
+  background: var(--app-bg-main);
+  border: 1px solid var(--app-border-strong);
+  box-shadow: 0 0 28px var(--app-glow);
+  max-height: min(42rem, calc(100vh - 2rem));
+  max-width: 36rem;
+  overflow: auto;
+  padding: 1rem;
+  position: relative;
+  width: min(100%, 36rem);
+}
+
+.auth-modal__header {
+  align-items: center;
+  border-bottom: 1px dashed var(--app-border);
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.85rem;
+  padding-bottom: 0.65rem;
+}
+
+.auth-modal__header h2 {
+  color: var(--app-text-strong);
+  font-size: 1rem;
+  letter-spacing: 0.08em;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.auth-modal__close {
+  align-items: center;
+  background: var(--app-surface);
+  border: 1px solid var(--app-border-strong);
+  color: var(--app-text);
+  cursor: pointer;
+  display: inline-flex;
+  height: 2rem;
+  justify-content: center;
+  padding: 0;
+  width: 2rem;
+}
+
+.auth-modal__close:hover,
+.auth-modal__close:focus-visible {
+  background: var(--app-surface-hover);
+  border-color: var(--app-accent);
+  box-shadow: 0 0 16px var(--app-glow);
+  outline: 1px solid var(--app-focus-ring);
+  outline-offset: 2px;
+}
+
+.webauthn-panel {
+  border: 1px dashed var(--app-border);
+  padding: 0.9rem;
+  display: grid;
+  gap: 0.6rem;
+}
+
+.webauthn-panel h2 {
+  margin: 0;
+  font-size: 0.95rem;
+  letter-spacing: 0.08em;
+  color: var(--app-text-strong);
+}
+
+.webauthn-panel__label {
+  color: var(--app-text-muted);
+  display: block;
+  font-size: 0.8rem;
+}
+
+.webauthn-panel__input {
+  background: var(--app-surface);
+  border: 1px solid var(--app-border-strong);
+  color: var(--app-text);
+  padding: 0.35rem 0.5rem;
+}
+
+.webauthn-panel__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.webauthn-panel__action {
+  background: var(--app-surface);
+  border: 1px solid var(--app-border-strong);
+  color: var(--app-text);
+  cursor: pointer;
+  display: inline-flex;
+  gap: 0.2rem;
+  justify-content: center;
+  min-height: 2rem;
+  padding: 0.45rem 0.8rem;
+  width: auto;
+}
+
+.webauthn-panel__action:hover,
+.webauthn-panel__action:focus-visible {
+  background: var(--app-surface-hover);
+  border-color: var(--app-accent);
+  box-shadow: 0 0 16px var(--app-glow);
+  outline: 1px solid var(--app-focus-ring);
+  outline-offset: 2px;
+}

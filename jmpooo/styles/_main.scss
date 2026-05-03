@@ -1,0 +1,48 @@
+.app-shell__main {
+  background-color: var(--app-bg-main);
+  padding: 1.25rem;
+  min-width: 0;
+  box-shadow: inset 0 0 28px rgba(0, 0, 0, 0.25);
+}
+
+.app-shell__main h1 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.app-shell__main p {
+  margin: 0;
+  color: var(--app-text-muted);
+  line-height: 1.45;
+}
+
+.content-section {
+  border: 1px dashed var(--app-border);
+  padding: 1rem;
+  min-height: calc(100% - 0.25rem);
+  box-shadow: inset 0 0 0 1px rgba(255, 176, 0, 0.05);
+  position: relative;
+  overflow: auto;
+}
+
+.content-section::before {
+  color: var(--app-accent-dim);
+  content: "session@jmp.ooo $ ";
+  display: block;
+  font-size: 0.85rem;
+  margin-bottom: 0.6rem;
+}
+
+button {
+  border-radius: 0;
+  border-width: 1px;
+  font: inherit;
+}
+
+button,
+a {
+  text-transform: uppercase;
+}

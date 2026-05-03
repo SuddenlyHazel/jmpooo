@@ -1,0 +1,33 @@
+.app-shell__action-bar {
+  background-color: var(--app-surface);
+  border-right: 1px solid var(--app-border);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  min-height: 0;
+  padding: 1rem;
+}
+
+.app-shell__action-bar h2 {
+  margin: 0 0 0.5rem 0;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--app-text-strong);
+}
+
+.action-bar__list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.action-bar__menu li,
+.action-bar__list li {
+  display: block;
+}
+
+.app-shell__action-bar button {
+  width: 100%;
+  text-align: left;
+}

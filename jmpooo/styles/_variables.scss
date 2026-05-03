@@ -1,0 +1,66 @@
+@font-face {
+  font-family: "JmpMono";
+  src:
+    local("IBM Plex Mono"),
+    local("IBM-Plex-Mono"),
+    url("fonts/ibm-plex-mono-latin-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "JmpMono";
+  src:
+    local("IBM Plex Mono Bold"),
+    local("IBM-Plex-Mono"),
+    url("fonts/ibm-plex-mono-latin-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --app-bg: #080400;
+  --app-bg-main: #0b0500;
+  --app-topbar-bg: #120a02;
+
+  --app-surface: #1a0f03;
+  --app-surface-hover: #2a1601;
+
+  --app-border: #5b360f;
+  --app-border-strong: #8f4e13;
+
+  --app-text: #ffcc52;
+  --app-text-muted: #b37a2d;
+
+  --app-text-strong: #ffe39a;
+  --app-accent: #ffb000;
+  --app-accent-hover: #ffc857;
+  --app-accent-dim: #5f2f0d;
+  --app-phosphor-dot: rgba(255, 179, 77, 0.09);
+  --app-phosphor-overlay:
+    repeating-radial-gradient(
+      circle at 50% 50%,
+      var(--app-phosphor-dot) 0,
+      var(--app-phosphor-dot) 1px,
+      transparent 1px,
+      transparent 4px
+    ),
+    linear-gradient(
+      to bottom,
+      transparent 0,
+      transparent 97%,
+      rgba(0, 0, 0, 0.14) 97%
+    );
+
+  --app-success: #f2b34d;
+  --app-warning: #ffb000;
+  --app-danger: #ff7048;
+  --app-info: #e3a13a;
+  --app-font-stack: "JmpMono", "IBM Plex Mono", "SFMono-Regular", Menlo, Monaco,
+    Consolas, "Liberation Mono", "Courier New", monospace;
+
+  --app-focus-ring: rgba(255, 176, 0, 0.55);
+  --app-glow: rgba(255, 176, 0, 0.24);
+}

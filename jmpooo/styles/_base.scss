@@ -1,0 +1,33 @@
+html,
+body {
+  margin: 0;
+  height: 100%;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  border-radius: 0;
+}
+
+html {
+  background: var(--app-bg);
+}
+
+body {
+  position: relative;
+  background-color: var(--app-bg);
+  background-image: var(--app-phosphor-overlay);
+  background-size: 3px 3px, 100% 2px;
+  background-attachment: fixed;
+  color: var(--app-text);
+  font-family: var(--app-font-stack);
+  letter-spacing: 0.02em;
+}
+
+#root,
+.app-shell {
+  height: 100%;
+  width: 100%;
+}

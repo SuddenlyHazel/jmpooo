@@ -1,0 +1,13 @@
+{
+  "rust-analyzer.linkedProjects": [
+    "Cargo.toml"
+  ],
+  "rust-analyzer.cargo.target": "wasm32-unknown-unknown",
+  "rust-analyzer.checkOnSave.allTargets": false,
+  "rust-analyzer.checkOnSave.command": "check",
+  "rust-analyzer.checkOnSave.extraArgs": [
+    "--target",
+    "wasm32-unknown-unknown"
+  ],
+  "rust-analyzer.cargo.useRustcWrapperForBuildScripts": false
+}
