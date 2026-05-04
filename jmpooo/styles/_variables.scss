@@ -2,8 +2,7 @@
   font-family: "JmpMono";
   src:
     local("IBM Plex Mono"),
-    local("IBM-Plex-Mono"),
-    url("fonts/ibm-plex-mono-latin-400.woff2") format("woff2");
+    local("IBM-Plex-Mono");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -13,8 +12,7 @@
   font-family: "JmpMono";
   src:
     local("IBM Plex Mono Bold"),
-    local("IBM-Plex-Mono"),
-    url("fonts/ibm-plex-mono-latin-700.woff2") format("woff2");
+    local("IBM-Plex-Mono");
   font-weight: 700;
   font-style: normal;
   font-display: swap;

@@ -6,15 +6,14 @@ use tracing_subscriber::{filter::Targets, prelude::*};
 use tracing_web::MakeWebConsoleWriter;
 
 fn main() {
-    // Configure tracing to output to browser console
     let fmt_layer = tracing_subscriber::fmt::layer()
-        .with_ansi(true) // This might not work in all browsers
-        .without_time() // std::time is not available in browsers
+        .with_ansi(false)
+        .without_time()
         .with_writer(MakeWebConsoleWriter::new())
         .with_filter(
             Targets::new()
-                .with_target("yew", tracing::Level::DEBUG) // yew trace can be verbose
-                .with_default(tracing::Level::TRACE),
+                .with_target("jmpooo", tracing::Level::INFO)
+                .with_default(tracing::Level::WARN),
         );
 
     tracing_subscriber::registry().with(fmt_layer).init();

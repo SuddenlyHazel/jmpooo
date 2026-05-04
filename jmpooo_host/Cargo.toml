@@ -4,6 +4,10 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+anyhow = "1"
 iroh = "0.98.2"
 iroh-webrtc-transport = "0.1.0-alpha.2"
+jmpooo_common = { path = "../jmpooo_common" }
 tokio = { version = "1.52.1", features = ["full"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
